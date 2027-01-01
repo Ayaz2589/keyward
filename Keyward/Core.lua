@@ -32,10 +32,17 @@ local function apply()
  frame:Show()
 end
 local function refresh()
- if not KeywardDB then return end
+ if not KeywardDB or not KeywardDB.enabled then return end
  for i,key in ipairs(keys[KeywardDB.profile]) do
   local kind,id=GetActionInfo(i)
-  local name=kind=="spell" and id and GetSpellInfo(id) or kind
+  local name=kind
+  if kind=="spell" and id then
+   if C_Spell and C_Spell.GetSpellName then
+    name=C_Spell.GetSpellName(id) or kind
+   elseif GetSpellInfo then
+    name=GetSpellInfo(id) or kind
+   end
+  end
   labels[i]:SetText(key..": "..(name or "Empty"))
  end
 end
