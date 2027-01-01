@@ -1,4 +1,4 @@
-## Interface: 11508
+## Interface: 16001, 16002
 ## Title: Keyward
 ## Notes: One-handed keyboard controls
 ## Version: 0.1.0
