@@ -1,0 +1,6 @@
+## Interface: 11508
+## Title: Keyward
+## Notes: One-handed keyboard controls
+## Version: 0.1.0
+## SavedVariables: KeywardDB
+Core.lua
