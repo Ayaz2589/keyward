@@ -1,0 +1,3 @@
+# MVP testing
+
+Install the Keyward directory under Interface/AddOns. The interface number is provisional; check the client build with `/dump select(4, GetBuildInfo())`. Enable with `/keyward right`; disable with `/keyward off`. Confirm movement, targeting, interaction, primary action slots 1–9 and Shift secondary bar slots 1–9, including in combat. Verify disabling restores existing bindings and profile switching is blocked in combat. Test left profile too. Overlay currently shows base slot names only, not cooldowns or shifted/paged actions. Camera, menus, ground targeting and customization are deferred. No in-game testing has been performed. No Wheelhouse code or assets are included.
